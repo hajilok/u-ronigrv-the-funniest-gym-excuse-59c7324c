@@ -6,6 +6,8 @@
 
 A tiny Node program that writes the funniest one-line excuse for skipping the gym today to `/output/entry.txt`. Built for the [make.fun bounty](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c).
 
+Current champion (Gen-2 defense round, 2026-12-01): **"The gym texted me 'we miss you'. I texted back 'new phone, who dis' from the treadmill I bought in 2021."** (104 characters) — replaces the Gen-1 "pre-workout... alphabetizing the spice rack" champion (rank #368, score 0.580991), winning by margin 3 in both slot orders; runner-up was "I stretched for the gym. Pulled something. Now I need to recover from preparing to exercise." (margin 1).
+
 ## Run
 
 ```bash

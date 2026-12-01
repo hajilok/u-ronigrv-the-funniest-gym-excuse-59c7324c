@@ -1,10 +1,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Champion line from the pairwise judge tournament (mean game score 0.61,
-// rewrite game 0.65 vs the original): a plain one-line gym excuse whose
-// payoff — alphabetizing the spice rack — lands on the last few words.
+// Gen-2 defense revision (2026-12-01, rank #368, score 0.580991, 8 paid
+// places): 21-candidate pairwise judge tournament, champion "The gym texted
+// me 'we miss you'. I texted back 'new phone, who dis' from the treadmill I
+// bought in 2021." — the "new phone, who dis" turn is unseen (criterion 2),
+// the 2021 treadmill is one specific vivid detail (criterion 4), and it
+// sounds exactly like a real dodge (criterion 3). Beats Gen-1 (pre-workout
+// ... alphabetizing the spice rack) by margin 3 in both slot orders; beats
+// runner-up B5 ("I stretched for the gym. Pulled something...") by margin 1.
 const ENTRY =
-  "I was going to go, but my pre-workout kicked in and now I'm alphabetizing the spice rack.";
+  "The gym texted me 'we miss you'. I texted back 'new phone, who dis' from the treadmill I bought in 2021.";
 
 // Self-check against the sealed scorer's gate: UTF-8 text, 1-200 chars,
 // one line, not only whitespace. Fail loudly instead of shipping a bad entry.
