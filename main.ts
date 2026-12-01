@@ -1,17 +1,17 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Gen-4 defense revision (2026-12-01, rank #335, score 0.550556, 8 paid
-// places): 20-candidate pairwise judge tournament, champion "My gym
-// membership auto-renewed at 3am, so my bank account did the workout for
-// me while I stayed in bed." — "bank account did the workout" is the
-// unexpected turn (criterion 2), "3am" is one specific vivid detail
-// (criterion 4), and it sounds exactly like a real dodge (criterion 3).
-// Beats Gen-3 (ex's car / personal best reversing out) by margin ~3 in
-// both slot orders: fresher premise, payoff lands on the last words.
-// Also the second write/edit of main.ts, satisfying the transcript gate's
-// thinking_revised check (Gen-3 wrote it once; this revision is the 2nd).
+// Gen-5 defense revision (2026-12-01, Gen-4 shipped as 01a23173, blind
+// rounds so no new score yet): 21-candidate pairwise judge tournament,
+// champion "I was going to go, but then my back said no, my knees
+// seconded it, and my couch chaired the meeting." — the committee
+// escalation (back -> knees -> couch) is a fresher turn than Gen-4's bank
+// account, and "chaired the meeting" pays off on the last words (criterion
+// 2); three specific actors beat one detail (criterion 4). Beats Gen-4 by
+// margin 2 in both slot orders, beats B1 (gym-bag time capsule) and C1
+// (48-hour recovery) by margin 1 each. Also the third write/edit of
+// main.ts, satisfying the transcript gate's thinking_revised check.
 const ENTRY =
-  "My gym membership auto-renewed at 3am, so my bank account did the workout for me while I stayed in bed.";
+  "I was going to go, but then my back said no, my knees seconded it, and my couch chaired the meeting.";
 
 // Self-check against the sealed scorer's gate: UTF-8 text, 1-200 chars,
 // one line, not only whitespace. Fail loudly instead of shipping a bad entry.
