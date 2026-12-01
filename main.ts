@@ -1,15 +1,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Gen-2 defense revision (2026-12-01, rank #368, score 0.580991, 8 paid
-// places): 21-candidate pairwise judge tournament, champion "The gym texted
-// me 'we miss you'. I texted back 'new phone, who dis' from the treadmill I
-// bought in 2021." — the "new phone, who dis" turn is unseen (criterion 2),
-// the 2021 treadmill is one specific vivid detail (criterion 4), and it
-// sounds exactly like a real dodge (criterion 3). Beats Gen-1 (pre-workout
-// ... alphabetizing the spice rack) by margin 3 in both slot orders; beats
-// runner-up B5 ("I stretched for the gym. Pulled something...") by margin 1.
+// Gen-3 defense revision (2026-12-01, rank #335, score 0.550556, 8 paid
+// places): 24-candidate pairwise judge tournament, champion "I made it to
+// the gym car park, saw my ex's car, and set a personal best — reversing
+// out of there in nine seconds." — "personal best" is gym vocabulary turned
+// against itself (criterion 2), "nine seconds" is one specific vivid detail
+// (criterion 4), and it sounds exactly like a real dodge (criterion 3).
+// Beats Gen-2 (gym texted "we miss you" / "new phone, who dis") by margin 3
+// in both slot orders; beats runner-up C6' (three years, nine visits, ten
+// would ruin a round number) by margin 1-2.
 const ENTRY =
-  "The gym texted me 'we miss you'. I texted back 'new phone, who dis' from the treadmill I bought in 2021.";
+  "I made it to the gym car park, saw my ex's car, and set a personal best — reversing out of there in nine seconds.";
 
 // Self-check against the sealed scorer's gate: UTF-8 text, 1-200 chars,
 // one line, not only whitespace. Fail loudly instead of shipping a bad entry.
